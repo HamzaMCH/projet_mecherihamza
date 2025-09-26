@@ -4,6 +4,6 @@
     <title>Vue JSP</title>
 </head>
 <body>
-    <h1>Bonjour depuis vue.jsp - version 1</h1>
+    <h1>Bonjour depuis vue.jsp - version 2</h1>
 </body>
 </html>
